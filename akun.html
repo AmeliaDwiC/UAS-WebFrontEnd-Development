@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Akun Saya</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body class="bg-gray-100">
+
+
+  <section class="w-full min-h-screen flex flex-col md:flex-row">
+    <div
+      class="w-full md:w-[65%] min-h-[640px] flex items-center justify-center bg-gradient-to-tr from-green-100 to-yellow-100 p-8">
+      <div class="max-w-xl text-center md:text-left">
+        <h1 class="text-5xl font-bold text-gray-900 mb-4">K-LAPAK</h1>
+        <p class="text-lg text-gray-700 mb-6">
+          Jelajahi berbagai penawaran terbaik, koleksi misterius, dan promosi eksklusif hanya di platform kami.
+        </p>
+        <button class="bg-black text-white py-2 px-6 rounded-full hover:bg-gray-800 transition">
+          Guide
+        </button>
+      </div>
+    </div>
+
+    <div class="w-full md:w-[35%] min-h-screen flex items-center justify-center bg-white p-4">
+      <div
+        class="w-[360px] h-[640px] bg-white rounded-3xl shadow-xl border border-gray-200 flex flex-col overflow-hidden">
+        <header class="bg-white px-4 py-4 border-b border-gray-200">
+          <h1 class="text-lg font-bold">Akun Saya</h1>
+        </header>
+        <div class="p-4 flex items-center gap-4">
+          <img src="https://i.pravatar.cc/80" alt="Profile"
+            class="w-16 h-16 rounded-full object-cover border border-gray-300" />
+          <div>
+            <div class="font-bold text-gray-800 text-sm">Amelia</div>
+            <div class="text-xs text-gray-500">ameliadwi708@gmail.com</div>
+          </div>
+        </div>
+        <div class="flex-grow overflow-auto">
+          <ul class="text-sm text-gray-700">
+            <li class="px-4 py-3 border-t border-gray-100 flex items-center gap-3 cursor-pointer hover:bg-gray-50">
+              <i class="fas fa-shopping-basket text-gray-500"></i> Pesanan Saya
+            </li>
+            <li class="px-4 py-3 border-t border-gray-100 flex items-center gap-3 cursor-pointer hover:bg-gray-50">
+              <i class="fas fa-heart text-gray-500"></i> Wishlist
+            </li>
+            <li class="px-4 py-3 border-t border-gray-100 flex items-center gap-3 cursor-pointer hover:bg-gray-50">
+              <i class="fas fa-map-marker-alt text-gray-500"></i> Alamat
+            </li>
+            <li class="px-4 py-3 border-t border-gray-100 flex items-center gap-3 cursor-pointer hover:bg-gray-50">
+              <i class="fas fa-cog text-gray-500"></i> Pengaturan
+            </li>
+            <li
+              class="px-4 py-3 border-t border-gray-100 flex items-center gap-3 cursor-pointer hover:bg-gray-50 text-red-600">
+              <a href="login.html"><i class="fas fa-sign-out-alt"></i> Keluar</a>
+            </li>
+          </ul>
+        </div>
+
+        <footer
+          class="bg-white border-t border-gray-200 flex justify-between px-6 py-2 text-gray-600 text-xs font-semibold">
+          <button onclick="window.location.href='index.html'" class="flex flex-col items-center  space-y-0.5">
+            <i class="fas fa-home text-lg"></i>
+            <span>Beranda</span>
+          </button>
+          <button onclick="window.location.href='seller-shop.html'" class="flex flex-col  items-center  space-y-0.5">
+            <i class="fas fa-shopping-bag text-lg"></i>
+            <span>Seller Shop</span>
+          </button>
+          <button onclick="window.location.href='telusuri.html'" class="flex flex-col items-center  space-y-0.5">
+            <i class="fas fa-search text-lg"></i>
+            <span>Telusuri</span>
+          </button>
+          <button onclick="window.location.href='checkout.html'" class="flex flex-col items-center  space-y-0.5">
+            <i class="fas fa-shopping-bag text-lg"></i>
+            <span>Topic</span>
+          </button>
+          <button onclick="window.location.href='akun.html'"
+            class="flex flex-col text-indigo-600 items-center space-y-0.5">
+            <i class="fas fa-user text-lg"></i>
+            <span>Akun</span>
+          </button>
+        </footer>
+
+      </div>
+    </div>
+
+  </section>
+
+</body>
+
+</html>

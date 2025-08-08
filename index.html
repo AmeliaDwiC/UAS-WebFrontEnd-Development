@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Produk & Promo</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <style>
+        .jumping-text span {
+            display: inline-block;
+            animation: jump 1s infinite;
+        }
+
+        .jumping-text span:nth-child(1) {
+            animation-delay: 0s;
+        }
+
+        .jumping-text span:nth-child(2) {
+            animation-delay: 0.05s;
+        }
+
+        .jumping-text span:nth-child(3) {
+            animation-delay: 0.1s;
+        }
+
+        .jumping-text span:nth-child(4) {
+            animation-delay: 0.15s;
+        }
+
+        .jumping-text span:nth-child(5) {
+            animation-delay: 0.2s;
+        }
+
+        .jumping-text span:nth-child(6) {
+            animation-delay: 0.25s;
+        }
+
+        .jumping-text span:nth-child(7) {
+            animation-delay: 0.3s;
+        }
+
+        .jumping-text span:nth-child(8) {
+            animation-delay: 0.35s;
+        }
+
+        .jumping-text span:nth-child(9) {
+            animation-delay: 0.4s;
+        }
+
+        .jumping-text span:nth-child(10) {
+            animation-delay: 0.45s;
+        }
+
+        .jumping-text span:nth-child(11) {
+            animation-delay: 0.5s;
+        }
+
+        @keyframes jump {
+
+            0%,
+            100% {
+                transform: translateY(0);
+            }
+
+            50% {
+                transform: translateY(-10px);
+            }
+        }
+
+        .scrollbar-hide::-webkit-scrollbar {
+            display: none;
+        }
+
+        .scrollbar-hide {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</head>
+
+<body class="bg-gray-100">
+    <section class="w-full min-h-screen flex flex-col md:flex-row">
+        <div
+            class="w-full md:w-[65%] min-h-[640px] flex items-center justify-center bg-gradient-to-tr from-green-100 to-yellow-100 p-8">
+            <div class="max-w-xl text-center md:text-left">
+                <h1 class="text-5xl font-bold text-gray-900 mb-4">K-LAPAK</h1>
+                <p class="text-lg text-gray-700 mb-6">
+                    Jelajahi berbagai penawaran terbaik, koleksi produk official, dan promosi eksklusif hanya di
+                    platform kami.
+                </p>
+                <button class="bg-black text-white py-2 px-6 rounded-full hover:bg-gray-800 transition">
+                    Guide
+                </button>
+            </div>
+        </div>
+
+        <div class="w-full md:w-[35%] min-h-screen flex items-center justify-center bg-white p-4">
+            <div
+                class="w-[360px] h-[640px] bg-white rounded-3xl shadow-xl border border-gray-200 flex flex-col overflow-hidden">
+                <div class="flex-grow overflow-auto">
+                    <header
+                        class="sticky top-0 bg-white z-20 flex items-center justify-between px-4 py-3 border-b border-gray-200">
+                        <div class="flex-grow flex items-center border border-gray-300 rounded-md overflow-hidden">
+                            <input type="text" placeholder="Cari produk..."
+                                class="px-3 py-2 w-full outline-none text-sm" />
+                            <button class="bg-blue-500 hover:bg-blue-600 text-white px-3">
+                                <i class="fas fa-search"></i>
+                            </button>
+                        </div>
+                        <div class="flex items-center gap-3 ml-3">
+                            <button onclick="window.location.href='wishlist.html'"
+                                class="flex flex-col items-center space-y-0.5">
+                                <i class="fas fa-heart text-red-500 cursor-pointer"></i>
+                            </button>
+                            <button onclick="window.location.href='keranjang.html'"
+                                class="flex flex-col items-center space-y-0.5">
+                                <i class="fas fa-shopping-cart text-gray-600 cursor-pointer"></i>
+                            </button>
+                        </div>
+                    </header>
+
+                    <div class="flex items-center space-x-6 px-4 py-2 overflow-x-auto scrollbar-hide">
+                        <a href="#" class="text-gray-600 hover:text-blue-600 whitespace-nowrap">Weekly Deals</a>
+                        <a href="#" class="text-gray-600 hover:text-blue-600 whitespace-nowrap">Hot Product</a>
+                        <a href="#" class="text-gray-600 hover:text-blue-600 whitespace-nowrap">Event</a>
+                        <a href="#" class="text-gray-600 hover:text-blue-600 whitespace-nowrap">Guide</a>
+                    </div>
+
+                    <div class="relative overflow-hidden">
+                        <div id="slider" class="whitespace-nowrap transition-transform duration-500 ease-in-out">
+                            <img src="assets/slider1.png" class="inline-block w-full" />
+                            <img src="assets/slider2.png" class="inline-block w-full" />
+                            <img src="assets/slider3.png" class="inline-block w-full" />
+                        </div>
+                    </div>
+
+                    <div class="px-4 py-3 border-b border-gray-200 overflow-x-auto scrollbar-hide flex gap-3">
+                        <button class="px-3 py-1 bg-black text-white rounded-full text-sm">ALL</button>
+                        <button class="px-3 py-1 bg-gray-200 rounded-full text-sm">AESPA</button>
+                        <button class="px-3 py-1 bg-gray-200 rounded-full text-sm">BTS</button>
+                        <button class="px-3 py-1 bg-gray-200 rounded-full text-sm">TWICE</button>
+                        <button class="px-3 py-1 bg-gray-200 rounded-full text-sm">NCT</button>
+                        <button class="px-3 py-1 bg-gray-200 rounded-full text-sm">ATEEZ</button>
+                    </div>
+
+                    <section class="px-4 mb-6">
+                        <h2 class="text-md font-bold mb-2">Weekly Deals</h2>
+                        <div id="produkScroll" class="flex gap-4 overflow-x-auto scroll-smooth scrollbar-hide pb-2">
+                            <a href="detail-produk.html?id=1"
+                                class="min-w-[140px] bg-white rounded-lg shadow p-2 flex-shrink-0 hover:shadow-md transition">
+                                <img src="assets/produk/card-1.jpg" class="rounded mb-2 w-full h-24 object-cover" />
+                                <div class="text-xs font-semibold text-gray-800">Musim Dingin</div>
+                                <div class="text-xs text-pink-500 font-bold">Rp129.000</div>
+                            </a>
+                            <a href="detail-produk.html?id=2"
+                                class="min-w-[140px] bg-white rounded-lg shadow p-2 flex-shrink-0 hover:shadow-md transition">
+                                <img src="assets/produk/card-2.jpg" class="rounded mb-2 w-full h-24 object-cover" />
+                                <div class="text-xs font-semibold text-gray-800">Jeongyeon kupluk</div>
+                                <div class="text-xs text-pink-500 font-bold">Rp75.000</div>
+                            </a>
+                            <a href="detail-produk.html?id=3"
+                                class="min-w-[140px] bg-white rounded-lg shadow p-2 flex-shrink-0 hover:shadow-md transition">
+                                <img src="assets/produk/card-3.jpg" class="rounded mb-2 w-full h-24 object-cover" />
+                                <div class="text-xs font-semibold text-gray-800">Winter Boneka</div>
+                                <div class="text-xs text-pink-500 font-bold">Rp490.000</div>
+                            </a>
+                            <a href="detail-produk.html?id=8"
+                                class="min-w-[140px] bg-white rounded-lg shadow p-2 flex-shrink-0 hover:shadow-md transition">
+                                <img src="assets/produk/card-8.jpg" class="rounded mb-2 w-full h-24 object-cover" />
+                                <div class="text-xs font-semibold text-gray-800">Haechan</div>
+                                <div class="text-xs text-pink-500 font-bold">Rp60.000</div>
+                            </a>
+                        </div>
+                    </section>
+
+                    <section class="px-4 mb-6">
+                        <h2 class="text-md font-bold mb-2">New Product</h2>
+                        <div class="flex gap-4 overflow-x-auto scroll-smooth scrollbar-hide pb-2">
+                            <a href="detail-produk.html?id=4"
+                                class="min-w-[140px] bg-white rounded-lg shadow p-2 flex-shrink-0 hover:shadow-md transition">
+                                <img src="assets/produk/card-4.jpg" class="rounded mb-2 w-full h-24 object-cover" />
+                                <div class="text-xs font-semibold text-gray-800">Album Aespa</div>
+                                <div class="text-xs text-pink-500 font-bold">Rp129.000</div>
+                            </a>
+                            <a href="detail-produk.html?id=5"
+                                class="min-w-[140px] bg-white rounded-lg shadow p-2 flex-shrink-0 hover:shadow-md transition">
+                                <img src="assets/produk/card-5.jpg" class="rounded mb-2 w-full h-24 object-cover" />
+                                <div class="text-xs font-semibold text-gray-800">Photocard Jisoo</div>
+                                <div class="text-xs text-pink-500 font-bold">Rp35.000</div>
+                            </a>
+                            <a href="detail-produk.html?id=6"
+                                class="min-w-[140px] bg-white rounded-lg shadow p-2 flex-shrink-0 hover:shadow-md transition">
+                                <img src="assets/produk/card-6.jpg" class="rounded mb-2 w-full h-24 object-cover" />
+                                <div class="text-xs font-semibold text-gray-800">Photocard Winter Fansign</div>
+                                <div class="text-xs text-pink-500 font-bold">Rp490.000</div>
+                            </a>
+                            <a href="detail-produk.html?id=7"
+                                class="min-w-[140px] bg-white rounded-lg shadow p-2 flex-shrink-0 hover:shadow-md transition">
+                                <img src="assets/produk/card-7.jpg" class="rounded mb-2 w-full h-24 object-cover" />
+                                <div class="text-xs font-semibold text-gray-800">Photocard</div>
+                                <div class="text-xs text-pink-500 font-bold">Rp40.000</div>
+                            </a>
+                        </div>
+                    </section>
+
+                    <!-- Category -->
+                    <section class="px-4 mb-6">
+                        <h2 class="text-md font-bold mb-2">Category</h2>
+                        <div class="px-4 py-3 border-b border-gray-200 overflow-x-auto scrollbar-hide flex gap-3">
+                            <button class="px-3 py-1 bg-black text-white rounded-full text-sm">ALL</button>
+                            <button class="px-3 py-1 bg-gray-200 rounded-full text-sm">Photocard</button>
+                            <button class="px-3 py-1 bg-gray-200 rounded-full text-sm">ALbum</button>
+                            <button class="px-3 py-1 bg-gray-200 rounded-full text-sm">Merchandise</button>
+                        </div>
+                    </section>
+
+                    <div class="bg-gray-100 border-t border-gray-300 mt-10">
+                        <div class="flex justify-center py-6">
+                            <div class="flex space-x-4">
+                                <button class="px-4 py-2 bg-blue-500 text-white text-sm rounded hover:bg-blue-600">Usage
+                                    Guide</button>
+                                <button
+                                    class="px-4 py-2 bg-blue-500 text-white text-sm rounded hover:bg-blue-600">FAQ</button>
+                            </div>
+                        </div>
+                        <div class="flex justify-center flex-wrap gap-4 text-sm text-gray-600 pb-4">
+                            <a href="#" class="hover:underline">Privacy Policy</a>
+                            <a href="#" class="hover:underline">Terms of Service</a>
+                            <a href="#" class="hover:underline">Contact</a>
+                            <a href="#" class="hover:underline">About</a>
+                        </div>
+                        <div class="text-center text-xs text-gray-500 py-4 border-t border-gray-200">
+                            &copy; 2025 K-LAPAK. All rights reserved.
+                        </div>
+                    </div>
+                </div>
+
+                <footer
+                    class="bg-white border-t border-gray-200 flex justify-between px-6 py-2 text-gray-600 text-xs font-semibold">
+                    <button onclick="window.location.href='index.html'"
+                        class="flex flex-col text-indigo-600 items-center space-y-0.5">
+                        <i class="fas fa-home text-lg"></i>
+                        <span>Beranda</span>
+                    </button>
+                    <button onclick="window.location.href='seller-shop.html'"
+                        class="flex flex-col items-center space-y-0.5">
+                        <i class="fas fa-shopping-bag text-lg"></i>
+                        <span>Seller Shop</span>
+                    </button>
+                    <button onclick="window.location.href='telusuri.html'"
+                        class="flex flex-col items-center space-y-0.5">
+                        <i class="fas fa-search text-lg"></i>
+                        <span>Telusuri</span>
+                    </button>
+                    <button onclick="window.location.href='populer.html'"
+                        class="flex flex-col items-center space-y-0.5">
+                        <i class="fas fa-shopping-bag text-lg"></i>
+                        <span>Topic</span>
+                    </button>
+                    <button onclick="window.location.href='akun.html'" class="flex flex-col items-center space-y-0.5">
+                        <i class="fas fa-user text-lg"></i>
+                        <span>Akun</span>
+                    </button>
+                </footer>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const slider = document.getElementById("slider");
+            const produkScroll = document.getElementById("produkScroll");
+            let currentIndex = 0;
+            let scrollInterval;
+
+            const stopAnimations = () => {
+                if (scrollInterval) clearInterval(scrollInterval);
+                produkScroll.removeEventListener('scroll', stopAnimations);
+                produkScroll.removeEventListener('mouseenter', stopAnimations);
+            };
+
+            function startSlider() {
+                setInterval(() => {
+                    currentIndex++;
+                    if (currentIndex >= slider.children.length) {
+                        currentIndex = 0;
+                    }
+                    slider.style.transform = `translateX(-${currentIndex * 100}%)`;
+                }, 3000);
+            }
+
+            function startProductScroll() {
+                scrollInterval = setInterval(() => {
+                    if (produkScroll.scrollLeft >= produkScroll.scrollWidth - produkScroll.clientWidth - 1) {
+                        produkScroll.scrollTo({ left: 0, behavior: 'smooth' });
+                    } else {
+                        produkScroll.scrollBy({ left: 160, behavior: 'smooth' });
+                    }
+                }, 4000);
+            }
+
+            startSlider();
+            startProductScroll();
+
+            produkScroll.addEventListener('scroll', stopAnimations);
+            produkScroll.addEventListener('mouseenter', stopAnimations);
+        });
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Seller Shop</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+
+<body class="bg-gray-100">
+
+  <section class="w-full min-h-screen flex flex-col md:flex-row">
+
+    <div class="w-full md:w-[65%] flex items-center justify-center bg-gradient-to-tr from-green-100 to-yellow-100 p-8">
+      <div class="max-w-xl text-center md:text-left">
+        <h1 class="text-5xl font-bold text-gray-900 mb-4">K-LAPAK</h1>
+        <p class="text-lg text-gray-700 mb-6">
+          Jelajahi berbagai penawaran terbaik, koleksi misterius, dan promosi eksklusif hanya di platform kami.
+        </p>
+        <button class="bg-black text-white py-2 px-6 rounded-full hover:bg-gray-800 transition">
+          Guide
+        </button>
+      </div>
+    </div>
+
+    <div class="w-full md:w-[35%] bg-white flex flex-col items-center justify-center">
+      <div
+        class="w-[360px] h-[640px] bg-white rounded-3xl shadow-xl border border-gray-200 flex flex-col overflow-hidden">
+
+        <header class="bg-white p-4 shadow-sm overflow-x-auto">
+          <div class="flex items-center justify-between mb-2">
+            <div class="relative inline-block text-left">
+              <div>
+                <button onclick="toggleDropdown()" class="focus:outline-none">
+                  <span class="text-gray-700">Pilih Kota ▼</span>
+                </button>
+              </div>
+
+              <div id="dropdownMenu"
+                class="hidden absolute z-10 mt-2 w-40 rounded-md shadow-lg bg-white ring-1 ring-black ring-opacity-5">
+                <div class="py-1 text-sm text-gray-700">
+                  <a href="#" class="block px-4 py-2 hover:bg-gray-100">Jakarta</a>
+                  <a href="#" class="block px-4 py-2 hover:bg-gray-100">Bandung</a>
+                  <a href="#" class="block px-4 py-2 hover:bg-gray-100">Surabaya</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <input id="searchInput" type="text" placeholder="Cari produk..."
+            class="w-full px-4 py-2 border border-gray-300 rounded-full focus:outline-none focus:ring focus:ring-indigo-300" />
+        </header>
+
+        <main class="flex-1 overflow-y-auto p-4">
+          <div class="px-4 py-2 border-b border-gray-200 overflow-x-auto flex gap-3">
+            <button class="px-3 py-1 bg-black text-white rounded-full text-sm">AESPA</button>
+            <button class="px-3 py-1 bg-gray-200 rounded-full text-sm">KARINA</button>
+            <button class="px-3 py-1 bg-gray-200 rounded-full text-sm">GISELLE</button>
+            <button class="px-3 py-1 bg-gray-200 rounded-full text-sm">WINTER</button>
+            <button class="px-3 py-1 bg-gray-200 rounded-full text-sm">NINGNING</button>
+          </div>
+          <div class="flex flex-wrap gap-2 p-4 overflow-x-auto flex">
+            <button class="px-4 py-2 bg-white border rounded hover:bg-blue-100 text-sm">
+              <i class="fas fa-filter text-gray-600"></i>
+            </button>
+            <button class="px-4 py-2 bg-white border rounded hover:bg-blue-100 text-sm">Price</button>
+            <button class="px-4 py-2 bg-white border rounded hover:bg-blue-100 text-sm">Category</button>
+            <button class="px-4 py-2 bg-white border rounded hover:bg-blue-100 text-sm">Delivery</button>
+          </div>
+          <div class="grid grid-cols-2 gap-4">
+            <div class="product-card bg-white rounded-lg shadow hover:shadow-md transition p-3">
+              <a href="detail-produk.html?id=1">
+                <img src="assets/produk/card-1.jpg" alt="Produk 1" class="w-full h-32 object-cover rounded-md mb-2">
+                <h3 class="text-sm font-semibold text-gray-800">Musim Dingin</h3>
+                <p class="text-sm text-gray-500">Rp129.000</p>
+              </a>
+            </div>
+            <div class="product-card bg-white rounded-lg shadow hover:shadow-md transition p-3">
+              <a href="detail-produk.html?id=2">
+                <img src="assets/produk/card-2.jpg" alt="Produk 2" class="w-full h-32 object-cover rounded-md mb-2">
+                <h3 class="text-sm font-semibold text-gray-800">Jeongyeon Kupluk</h3>
+                <p class="text-sm text-gray-500">Rp75.000</p>
+              </a>
+            </div>
+            <div class="product-card bg-white rounded-lg shadow hover:shadow-md transition p-3">
+              <a href="detail-produk.html?id=3">
+                <img src="assets/produk/card-3.jpg" alt="Produk 3" class="w-full h-32 object-cover rounded-md mb-2">
+                <h3 class="text-sm font-semibold text-gray-800">Winter Boneka</h3>
+                <p class="text-sm text-gray-500">Rp490.000</p>
+              </a>
+            </div>
+            <div class="product-card bg-white rounded-lg shadow hover:shadow-md transition p-3">
+              <a href="detail-produk.html?id=4">
+                <img src="assets/produk/card-4.jpg" alt="Produk 4" class="w-full h-32 object-cover rounded-md mb-2">
+                <h3 class="text-sm font-semibold text-gray-800">Aespa Winer</h3>
+                <p class="text-sm text-gray-500">Rp129.000</p>
+              </a>
+            </div>
+            <div class="product-card bg-white rounded-lg shadow hover:shadow-md transition p-3">
+              <a href="detail-produk.html?id=5">
+                <img src="assets/produk/card-5.jpg" alt="Produk 4" class="w-full h-32 object-cover rounded-md mb-2">
+                <h3 class="text-sm font-semibold text-gray-800">Jihyo Bear/h3>
+                  <p class="text-sm text-gray-500">Rp35.000</p>
+              </a>
+            </div>
+            <div class="product-card bg-white rounded-lg shadow hover:shadow-md transition p-3">
+              <a href="detail-produk.html?id=6">
+                <img src="assets/produk/card-6.jpg" alt="Produk 4" class="w-full h-32 object-cover rounded-md mb-2">
+                <h3 class="text-sm font-semibold text-gray-800">Winter Fansign</h3>
+                <p class="text-sm text-gray-500">Rp490.000</p>
+              </a>
+            </div>
+            <div class="product-card bg-white rounded-lg shadow hover:shadow-md transition p-3">
+              <a href="detail-produk.html?id=7">
+                <img src="assets/produk/card-7.jpg" alt="Produk 4" class="w-full h-32 object-cover rounded-md mb-2">
+                <h3 class="text-sm font-semibold text-gray-800">Winter Biduan</h3>
+                <p class="text-sm text-gray-500">Rp50.000</p>
+              </a>
+            </div>
+            <div class="product-card bg-white rounded-lg shadow hover:shadow-md transition p-3">
+              <a href="detail-produk.html?id=8">
+                <img src="assets/produk/card-8.jpg" alt="Produk 4" class="w-full h-32 object-cover rounded-md mb-2">
+                <h3 class="text-sm font-semibold text-gray-800">Haechan Kotak-Kotak</h3>
+                <p class="text-sm text-gray-500">Rp60.000</p>
+              </a>
+            </div>
+          </div>
+
+          <div class="bg-gray-100 border-t border-gray-300 mt-10">
+            <div class="text-center text-xs text-gray-500 py-4 border-t border-gray-200">
+              &copy; 2025 K-LAPAK. All rights reserved.
+            </div>
+          </div>
+        </main>
+        <footer
+          class="bg-white border-t border-gray-200 flex justify-between px-6 py-2 text-gray-600 text-xs font-semibold">
+          <button onclick="window.location.href='index.html'" class="flex flex-col items-center  space-y-0.5">
+            <i class="fas fa-home text-lg"></i>
+            <span>Beranda</span>
+          </button>
+          <button onclick="window.location.href='seller-shop.html'"
+            class="flex flex-col text-indigo-600 items-center space-y-0.5">
+            <i class="fas fa-shopping-bag text-lg"></i>
+            <span>Seller Shop</span>
+          </button>
+          <button onclick="window.location.href='telusuri.html'" class="flex flex-col items-center  space-y-0.5">
+            <i class="fas fa-search text-lg"></i>
+            <span>Telusuri</span>
+          </button>
+          <button onclick="window.location.href='checkout.html'" class="flex flex-col items-center  space-y-0.5">
+            <i class="fas fa-shopping-bag text-lg"></i>
+            <span>Topic</span>
+          </button>
+          <button onclick="window.location.href='akun.html'" class="flex flex-col items-center  space-y-0.5">
+            <i class="fas fa-user text-lg"></i>
+            <span>Akun</span>
+          </button>
+        </footer>
+
+      </div>
+    </div>
+  </section>
+
+  <script>
+    function toggleDropdown() {
+      document.getElementById("dropdownMenu").classList.toggle("hidden");
+    }
+
+    document.addEventListener('click', function (e) {
+      const menu = document.getElementById("dropdownMenu");
+      const button = menu.previousElementSibling;
+      if (!menu.contains(e.target) && !button.contains(e.target)) {
+        menu.classList.add("hidden");
+      }
+    });
+
+    const searchInput = document.getElementById("searchInput");
+    const productCards = document.querySelectorAll(".product-card");
+
+    searchInput.addEventListener("input", function () {
+      const keyword = this.value.toLowerCase();
+      productCards.forEach(card => {
+        const name = card.dataset.name.toLowerCase();
+        card.style.display = name.includes(keyword) ? "block" : "none";
+      });
+    });
+  </script>
+</body>
+</html>
